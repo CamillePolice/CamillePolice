@@ -7,7 +7,7 @@
 
 # Camille Police
 
-**Fullstack developer · Rennes, FR**
+**Fullstack developer · Rennes, FR** · [camillepolice.com](https://camillepolice.com)
 
 *Passionate about clean architecture, self-hosted infrastructure, and AI.*
 
@@ -39,16 +39,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=CamillePolice&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00DC82&icon_color=00DC82&text_color=c9d1d9&include_all_commits=true&count_private=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CamillePolice&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00DC82&text_color=c9d1d9&langs_count=8" height="170"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=CamillePolice&theme=tokyonight&hide_border=true&background=0d1117&ring=00DC82&fire=00DC82&currStreakLabel=00DC82" height="150"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=CamillePolice&theme=tokyonight&no-bg=true&no-frame=true&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A,B" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=CamillePolice&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00DC82&line=00DC82&point=ffffff" width="100%"/>
 
 </div>
 
@@ -60,6 +51,7 @@
 |---------|---------|-------|--------|
 | **Project-Flow** | Claranet · internal PM app | Nuxt 4, Drizzle, GCP Cloud Run | `2025 · active` |
 | **ClaraCharge** | Claranet · EV charging booking | Nuxt 4, Auth0, PostgreSQL | `2025 · active` |
+| **Scarif Homelab** | self-hosted · 30+ services · [landscape ↗](https://landscape.camillepolice.com) | Docker, Traefik, UGOS, GitLab CI | `2025 · active` |
 | **Asheal** | entrepreneuriat · healthcare SaaS | Nuxt, Gin, NestJS, Terraform | `2021 → shipped` |
 | **Lynksee** | IT Link · ophthalmic surgery | Vue 3, ExpressJS, MongoDB | `2022—2024 · shipped` |
 | **OPVigil** | IT Link · gouv.fr | Angular, Symfony, WebSocket | `2021—2024 · shipped` |
